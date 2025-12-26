@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YouTube Summarizer</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>YouTube Summarizer</h1>
+
+    <label for="url">YouTube URL</label>
+    <input id="url" type="text" placeholder="https://www.youtube.com/watch?v=..." />
+
+    <label for="summary">Summary type <small>(short = max 3 lines, detailed = max 10 lines)</small></label>
+    <select id="summary">
+      <option value="short" selected>Short (concise — max 3 lines)</option>
+      <option value="detailed">Detailed (sections & timestamps — max 10 lines)</option>
+    </select>
+
+    <button id="summarizeBtn">Summarize</button>
+
+    <div id="status" class="status"></div>
+
+    <pre id="result" class="result"></pre>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
